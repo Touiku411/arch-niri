@@ -11,7 +11,7 @@ PKGS_PACMAN=(
     "waybar"
     "swaybg"
     "swayidle"
-    "rofi-wayland"
+    "rofi"
     "swaync"       
     "cava"     
     "fastfetch"
@@ -23,6 +23,9 @@ PKGS_PACMAN=(
     "libnotify"
     "ttf-jetbrains-mono-nerd"
     "wlogout"
+    "xwayland-satellite"
+    "xdg-desktop-portal-gnome"
+
 )
 PKGS_AUR=(
 )
