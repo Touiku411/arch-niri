@@ -25,7 +25,7 @@ PKGS_PACMAN=(
     "wlogout"
     "xwayland-satellite"
     "xdg-desktop-portal-gnome"
-
+    "capitaine-cursors"
 )
 PKGS_AUR=(
 )

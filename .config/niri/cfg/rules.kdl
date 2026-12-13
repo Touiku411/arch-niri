@@ -1,9 +1,16 @@
     window-rule {
-        geometry-corner-radius 20 // Set every window radius to 20
+        geometry-corner-radius 0 // Set every window radius to 20
         clip-to-geometry true
     }
 
-     // if you use steam you will probably like these
+    window-rule {
+        background-effect {
+          blur true
+          xray false
+        }
+    }
+
+    // if you use steam you will probably like these
     window-rule {
         match app-id="steam"
         exclude title=r#"^[Ss]team$"#
@@ -17,6 +24,6 @@
     }
 
     layer-rule {
-        match namespace="^noctalia-wallpaper*"
+        match namespace="^wallpaper$" // swaybg
         place-within-backdrop true
     }
