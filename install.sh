@@ -21,13 +21,13 @@ PKGS_PACMAN=(
     "grim"
     "slurp"
     "libnotify"
-    "ttf-jetbrains-mono-nerd"
-    "wlogout"
+    "ttf-jetbrains-mono-nerd"    
     "xwayland-satellite"
     "xdg-desktop-portal-gnome"
     "capitaine-cursors"
 )
 PKGS_AUR=(
+    "wlogout"
 )
 
 sudo pacman -Syu --noconfirm
